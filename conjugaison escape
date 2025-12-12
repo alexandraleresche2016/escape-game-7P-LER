@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>🎉 Bravo !</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; text-align:center; background:#f6fbff; color:#0b2b3a; padding:40px; }
+    .card { display:inline-block; background:white; padding:24px; border-radius:12px; box-shadow: 0 6px 18px rgba(11,43,58,0.08); max-width:520px; }
+    h1 { margin:0 0 8px 0; font-size:34px; }
+    p { margin:8px 0; font-size:18px; }
+    .secret { margin-top:14px; font-weight:700; color:#145a91; }
+    .sticker { font-size:56px; margin-bottom:8px; }
+    footer { margin-top:18px; font-size:13px; color:#56707f; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="sticker">🎉</div>
+    <h1>Félicitations !</h1>
+    <p>Vous avez résolu l’escape game grammatical.</p>
+    <p>Les verbes sont sauvés — le Grammairaptor est enfin calmé.</p>
+    <p class="secret">Code équipe : <span id="code">VERBES-2025</span></p>
+    <footer>Montre ceci à ton professeur pour récupérer la récompense 🏅</footer>
+  </div>
+</body>
+</html>
